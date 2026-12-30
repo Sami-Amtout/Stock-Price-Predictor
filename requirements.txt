@@ -1,0 +1,9 @@
+# Dependencies for stock_predictor.ipynb
+jupyterlab
+ipykernel
+pandas
+numpy
+matplotlib
+scikit-learn
+yfinance
+joblib
